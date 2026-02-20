@@ -13,7 +13,7 @@ import {
 } from "@/types";
 
 // IMPORTANT: Replace with your own domain address - it's used for SEO in meta tags and schema
-const baseURL: string = "https://vuraleren.com";
+const baseURL: string = "https://nursucerenakyurt.com";
 
 const routes: RoutesConfig = {
   "/": true,
